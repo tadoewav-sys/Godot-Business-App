@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[node name="Card" type="PanelContainer"]
+size_flags_horizontal = 3
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
